@@ -182,3 +182,50 @@ h1.entry-title a,  h3 a, h4 a {
 h3 a:hover, h4 a:hover {
     text-decoration: none;
 }
+
+/* Sidecar: a project's logo on its card */
+.postcard-logo {
+    width: 64px;
+    height: 64px;
+    margin-bottom: 1rem;
+}
+
+/* Sidecar: a row of small pictures */
+.watches {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(0.5rem, 3vw, 1.5rem);
+    margin: var(--pico-spacing) 0 calc(var(--pico-spacing) * 2);
+}
+
+.watches img {
+    flex: 1 1 0;
+    min-width: 0;
+    max-width: 125px;
+    height: auto;
+}
+
+/* On phones, let the menu wrap onto a second line instead of running off the screen */
+@media (max-width: 480px) {
+    header > nav,
+    header > nav > ul:last-child {
+        flex-wrap: wrap;
+    }
+
+    header > nav > ul:last-child {
+        margin-left: -0.2rem;
+    }
+
+    header > nav > ul:last-child > li {
+        padding: 0.25rem 0.2rem;
+    }
+
+    header > nav > ul:first-child {
+        width: 100%;
+    }
+
+    header > nav > ul > li {
+        white-space: nowrap;
+    }
+}
