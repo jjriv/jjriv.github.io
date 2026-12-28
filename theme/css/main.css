@@ -190,6 +190,26 @@ h3 a:hover, h4 a:hover {
     margin-bottom: 1rem;
 }
 
+/* Sidecar: a project's logo after its name in the headline, like an asterisk */
+.title-logo {
+    height: 0.5em;
+    width: auto;
+    margin-left: 0.08em;
+    vertical-align: 0.32em;
+}
+
+/* A thin line between an article and its footnotes */
+hr.footnotes {
+    margin: calc(var(--pico-spacing) * 2) 0 var(--pico-spacing);
+    border-top-color: var(--pico-color-sand-200);
+}
+
+/* The same flower at the start of its footnote. Small text needs it a little bigger. */
+.footnote .title-logo {
+    height: 0.7em;
+    margin-left: 0;
+}
+
 /* Sidecar: a row of small pictures */
 .watches {
     display: flex;
